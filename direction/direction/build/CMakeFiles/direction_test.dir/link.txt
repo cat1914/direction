@@ -1,0 +1,1 @@
+/usr/bin/c++ CMakeFiles/direction_test.dir/src/main.cpp.o -o direction_test  -Wl,-rpath,/workspace/direction/direction/build libdirection-0.0.1.so 

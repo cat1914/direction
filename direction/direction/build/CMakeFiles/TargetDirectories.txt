@@ -1,0 +1,8 @@
+/workspace/direction/direction/build/CMakeFiles/direction.dir
+/workspace/direction/direction/build/CMakeFiles/direction_test.dir
+/workspace/direction/direction/build/CMakeFiles/edit_cache.dir
+/workspace/direction/direction/build/CMakeFiles/rebuild_cache.dir
+/workspace/direction/direction/build/CMakeFiles/list_install_components.dir
+/workspace/direction/direction/build/CMakeFiles/install.dir
+/workspace/direction/direction/build/CMakeFiles/install/local.dir
+/workspace/direction/direction/build/CMakeFiles/install/strip.dir
