@@ -83,19 +83,19 @@ CMakeFiles/direction.dir/src/Vector3.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/direction.dir/src/Vector3.cpp.s"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /workspace/direction/direction/src/Vector3.cpp -o CMakeFiles/direction.dir/src/Vector3.cpp.s
 
-CMakeFiles/direction.dir/src/Direction.cpp.o: CMakeFiles/direction.dir/flags.make
-CMakeFiles/direction.dir/src/Direction.cpp.o: /workspace/direction/direction/src/Direction.cpp
-CMakeFiles/direction.dir/src/Direction.cpp.o: CMakeFiles/direction.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspace/direction/direction/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building CXX object CMakeFiles/direction.dir/src/Direction.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/direction.dir/src/Direction.cpp.o -MF CMakeFiles/direction.dir/src/Direction.cpp.o.d -o CMakeFiles/direction.dir/src/Direction.cpp.o -c /workspace/direction/direction/src/Direction.cpp
+CMakeFiles/direction.dir/src/Rotation.cpp.o: CMakeFiles/direction.dir/flags.make
+CMakeFiles/direction.dir/src/Rotation.cpp.o: /workspace/direction/direction/src/Rotation.cpp
+CMakeFiles/direction.dir/src/Rotation.cpp.o: CMakeFiles/direction.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspace/direction/direction/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building CXX object CMakeFiles/direction.dir/src/Rotation.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/direction.dir/src/Rotation.cpp.o -MF CMakeFiles/direction.dir/src/Rotation.cpp.o.d -o CMakeFiles/direction.dir/src/Rotation.cpp.o -c /workspace/direction/direction/src/Rotation.cpp
 
-CMakeFiles/direction.dir/src/Direction.cpp.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/direction.dir/src/Direction.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /workspace/direction/direction/src/Direction.cpp > CMakeFiles/direction.dir/src/Direction.cpp.i
+CMakeFiles/direction.dir/src/Rotation.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/direction.dir/src/Rotation.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /workspace/direction/direction/src/Rotation.cpp > CMakeFiles/direction.dir/src/Rotation.cpp.i
 
-CMakeFiles/direction.dir/src/Direction.cpp.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/direction.dir/src/Direction.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /workspace/direction/direction/src/Direction.cpp -o CMakeFiles/direction.dir/src/Direction.cpp.s
+CMakeFiles/direction.dir/src/Rotation.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/direction.dir/src/Rotation.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /workspace/direction/direction/src/Rotation.cpp -o CMakeFiles/direction.dir/src/Rotation.cpp.s
 
 CMakeFiles/direction.dir/src/RotationalBody.cpp.o: CMakeFiles/direction.dir/flags.make
 CMakeFiles/direction.dir/src/RotationalBody.cpp.o: /workspace/direction/direction/src/RotationalBody.cpp
@@ -156,7 +156,7 @@ CMakeFiles/direction.dir/src/DirectionExports.cpp.s: cmake_force
 # Object files for target direction
 direction_OBJECTS = \
 "CMakeFiles/direction.dir/src/Vector3.cpp.o" \
-"CMakeFiles/direction.dir/src/Direction.cpp.o" \
+"CMakeFiles/direction.dir/src/Rotation.cpp.o" \
 "CMakeFiles/direction.dir/src/RotationalBody.cpp.o" \
 "CMakeFiles/direction.dir/src/RotationalForce.cpp.o" \
 "CMakeFiles/direction.dir/src/RotationalWorld.cpp.o" \
@@ -166,7 +166,7 @@ direction_OBJECTS = \
 direction_EXTERNAL_OBJECTS =
 
 libdirection-0.0.1.so: CMakeFiles/direction.dir/src/Vector3.cpp.o
-libdirection-0.0.1.so: CMakeFiles/direction.dir/src/Direction.cpp.o
+libdirection-0.0.1.so: CMakeFiles/direction.dir/src/Rotation.cpp.o
 libdirection-0.0.1.so: CMakeFiles/direction.dir/src/RotationalBody.cpp.o
 libdirection-0.0.1.so: CMakeFiles/direction.dir/src/RotationalForce.cpp.o
 libdirection-0.0.1.so: CMakeFiles/direction.dir/src/RotationalWorld.cpp.o

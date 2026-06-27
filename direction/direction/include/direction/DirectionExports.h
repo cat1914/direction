@@ -1,5 +1,5 @@
-#ifndef DIRECTION_C_EXPORTS_H
-#define DIRECTION_C_EXPORTS_H
+#ifndef DIRECTION_EXPORTS_H
+#define DIRECTION_EXPORTS_H
 
 #include "Export.h"
 
@@ -16,15 +16,15 @@ DIRECTION_API float direction_Vector3_getX(void* vec);
 DIRECTION_API float direction_Vector3_getY(void* vec);
 DIRECTION_API float direction_Vector3_getZ(void* vec);
 
-// Direction operations
-DIRECTION_API void* direction_Direction_create();
-DIRECTION_API void* direction_Direction_create_with_params(float pitch, float yaw, float roll);
-DIRECTION_API void direction_Direction_destroy(void* dir);
-DIRECTION_API void direction_Direction_set(void* dir, float pitch, float yaw, float roll);
-DIRECTION_API float direction_Direction_getPitch(void* dir);
-DIRECTION_API float direction_Direction_getYaw(void* dir);
-DIRECTION_API float direction_Direction_getRoll(void* dir);
-DIRECTION_API void direction_Direction_reset(void* dir);
+// Rotation operations
+DIRECTION_API void* direction_Rotation_create();
+DIRECTION_API void* direction_Rotation_create_with_params(float pitch, float yaw, float roll);
+DIRECTION_API void direction_Rotation_destroy(void* rot);
+DIRECTION_API void direction_Rotation_set(void* rot, float pitch, float yaw, float roll);
+DIRECTION_API float direction_Rotation_getPitch(void* rot);
+DIRECTION_API float direction_Rotation_getYaw(void* rot);
+DIRECTION_API float direction_Rotation_getRoll(void* rot);
+DIRECTION_API void direction_Rotation_reset(void* rot);
 
 // RotationalBody operations
 DIRECTION_API void* direction_RotationalBody_create();
@@ -38,7 +38,7 @@ DIRECTION_API void direction_RotationalBody_setStatic(void* body, int value);
 DIRECTION_API int direction_RotationalBody_getStatic(void* body);
 DIRECTION_API void direction_RotationalBody_reset(void* body);
 
-// Direction getters for RotationalBody
+// Rotation getters for RotationalBody
 DIRECTION_API float direction_RotationalBody_getPitch(void* body);
 DIRECTION_API float direction_RotationalBody_getYaw(void* body);
 DIRECTION_API float direction_RotationalBody_getRoll(void* body);

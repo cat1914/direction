@@ -1,7 +1,7 @@
-CMakeFiles/direction.dir/src/Direction.cpp.o: \
- /workspace/direction/direction/src/Direction.cpp \
+CMakeFiles/direction.dir/src/Rotation.cpp.o: \
+ /workspace/direction/direction/src/Rotation.cpp \
  /usr/include/stdc-predef.h \
- /workspace/direction/direction/include/direction/Direction.h \
+ /workspace/direction/direction/include/direction/Rotation.h \
  /workspace/direction/direction/include/direction/Export.h \
  /workspace/direction/direction/include/direction/Vector3.h \
  /usr/include/c++/13/cmath /usr/include/c++/13/bits/requires_hosted.h \

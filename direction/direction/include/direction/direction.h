@@ -3,7 +3,7 @@
 
 #include "Export.h"
 #include "Vector3.h"
-#include "Direction.h"
+#include "Rotation.h"
 #include "RotationalBody.h"
 #include "RotationalForce.h"
 #include "RotationalWorld.h"

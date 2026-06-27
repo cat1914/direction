@@ -59,7 +59,7 @@ void RotationalBody::update(float deltaTime) {
     angularVelocity.yaw += angularAcceleration.yaw * deltaTime;
     angularVelocity.roll += angularAcceleration.roll * deltaTime;
 
-    direction.applyAngularVelocity(angularVelocity, deltaTime);
+    rotation.applyAngularVelocity(angularVelocity, deltaTime);
 
     angularAcceleration.reset();
 }
@@ -79,7 +79,7 @@ bool RotationalBody::getStatic() const {
 }
 
 void RotationalBody::reset() {
-    direction.reset();
+    rotation.reset();
     angularVelocity.reset();
     angularAcceleration.reset();
     isOscillating = false;

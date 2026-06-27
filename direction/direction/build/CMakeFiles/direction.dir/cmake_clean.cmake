@@ -1,8 +1,8 @@
 file(REMOVE_RECURSE
-  "CMakeFiles/direction.dir/src/Direction.cpp.o"
-  "CMakeFiles/direction.dir/src/Direction.cpp.o.d"
   "CMakeFiles/direction.dir/src/DirectionExports.cpp.o"
   "CMakeFiles/direction.dir/src/DirectionExports.cpp.o.d"
+  "CMakeFiles/direction.dir/src/Rotation.cpp.o"
+  "CMakeFiles/direction.dir/src/Rotation.cpp.o.d"
   "CMakeFiles/direction.dir/src/RotationalBody.cpp.o"
   "CMakeFiles/direction.dir/src/RotationalBody.cpp.o.d"
   "CMakeFiles/direction.dir/src/RotationalForce.cpp.o"
