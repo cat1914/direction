@@ -5,7 +5,7 @@ CMakeFiles/direction.dir/src/RotationalWorld.cpp.o: \
  /workspace/direction/direction/include/direction/Export.h \
  /workspace/direction/direction/include/direction/RotationalBody.h \
  /workspace/direction/direction/include/direction/Vector3.h \
- /workspace/direction/direction/include/direction/Direction.h \
+ /workspace/direction/direction/include/direction/Rotation.h \
  /workspace/direction/direction/include/direction/RotationalForce.h \
  /usr/include/c++/13/vector /usr/include/c++/13/bits/requires_hosted.h \
  /usr/include/x86_64-linux-gnu/c++/13/bits/c++config.h \

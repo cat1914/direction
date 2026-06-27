@@ -187,30 +187,6 @@ direction_test/fast:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/direction_test.dir/build.make CMakeFiles/direction_test.dir/build
 .PHONY : direction_test/fast
 
-src/Direction.o: src/Direction.cpp.o
-.PHONY : src/Direction.o
-
-# target to build an object file
-src/Direction.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/direction.dir/build.make CMakeFiles/direction.dir/src/Direction.cpp.o
-.PHONY : src/Direction.cpp.o
-
-src/Direction.i: src/Direction.cpp.i
-.PHONY : src/Direction.i
-
-# target to preprocess a source file
-src/Direction.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/direction.dir/build.make CMakeFiles/direction.dir/src/Direction.cpp.i
-.PHONY : src/Direction.cpp.i
-
-src/Direction.s: src/Direction.cpp.s
-.PHONY : src/Direction.s
-
-# target to generate assembly for a file
-src/Direction.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/direction.dir/build.make CMakeFiles/direction.dir/src/Direction.cpp.s
-.PHONY : src/Direction.cpp.s
-
 src/DirectionExports.o: src/DirectionExports.cpp.o
 .PHONY : src/DirectionExports.o
 
@@ -234,6 +210,30 @@ src/DirectionExports.s: src/DirectionExports.cpp.s
 src/DirectionExports.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/direction.dir/build.make CMakeFiles/direction.dir/src/DirectionExports.cpp.s
 .PHONY : src/DirectionExports.cpp.s
+
+src/Rotation.o: src/Rotation.cpp.o
+.PHONY : src/Rotation.o
+
+# target to build an object file
+src/Rotation.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/direction.dir/build.make CMakeFiles/direction.dir/src/Rotation.cpp.o
+.PHONY : src/Rotation.cpp.o
+
+src/Rotation.i: src/Rotation.cpp.i
+.PHONY : src/Rotation.i
+
+# target to preprocess a source file
+src/Rotation.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/direction.dir/build.make CMakeFiles/direction.dir/src/Rotation.cpp.i
+.PHONY : src/Rotation.cpp.i
+
+src/Rotation.s: src/Rotation.cpp.s
+.PHONY : src/Rotation.s
+
+# target to generate assembly for a file
+src/Rotation.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/direction.dir/build.make CMakeFiles/direction.dir/src/Rotation.cpp.s
+.PHONY : src/Rotation.cpp.s
 
 src/RotationalBody.o: src/RotationalBody.cpp.o
 .PHONY : src/RotationalBody.o
@@ -369,12 +369,12 @@ help:
 	@echo "... rebuild_cache"
 	@echo "... direction"
 	@echo "... direction_test"
-	@echo "... src/Direction.o"
-	@echo "... src/Direction.i"
-	@echo "... src/Direction.s"
 	@echo "... src/DirectionExports.o"
 	@echo "... src/DirectionExports.i"
 	@echo "... src/DirectionExports.s"
+	@echo "... src/Rotation.o"
+	@echo "... src/Rotation.i"
+	@echo "... src/Rotation.s"
 	@echo "... src/RotationalBody.o"
 	@echo "... src/RotationalBody.i"
 	@echo "... src/RotationalBody.s"

@@ -8,7 +8,7 @@ include_directories(include)
 
 add_library(direction SHARED
     src/Vector3.cpp
-    src/Direction.cpp
+    src/Rotation.cpp
     src/RotationalBody.cpp
     src/RotationalForce.cpp
     src/RotationalWorld.cpp

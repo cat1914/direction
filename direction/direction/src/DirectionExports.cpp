@@ -1,6 +1,6 @@
 #include "direction/DirectionExports.h"
 #include "direction/Vector3.h"
-#include "direction/Direction.h"
+#include "direction/Rotation.h"
 #include "direction/RotationalBody.h"
 #include "direction/RotationalForce.h"
 #include "direction/RotationalWorld.h"
@@ -40,37 +40,37 @@ DIRECTION_API float direction_Vector3_getZ(void* vec) {
     return static_cast<Vector3*>(vec)->z;
 }
 
-// Direction operations
-DIRECTION_API void* direction_Direction_create() {
-    return new Direction();
+// Rotation operations
+DIRECTION_API void* direction_Rotation_create() {
+    return new Rotation();
 }
 
-DIRECTION_API void* direction_Direction_create_with_params(float pitch, float yaw, float roll) {
-    return new Direction(pitch, yaw, roll);
+DIRECTION_API void* direction_Rotation_create_with_params(float pitch, float yaw, float roll) {
+    return new Rotation(pitch, yaw, roll);
 }
 
-DIRECTION_API void direction_Direction_destroy(void* dir) {
-    delete static_cast<Direction*>(dir);
+DIRECTION_API void direction_Rotation_destroy(void* rot) {
+    delete static_cast<Rotation*>(rot);
 }
 
-DIRECTION_API void direction_Direction_set(void* dir, float pitch, float yaw, float roll) {
-    static_cast<Direction*>(dir)->set(pitch, yaw, roll);
+DIRECTION_API void direction_Rotation_set(void* rot, float pitch, float yaw, float roll) {
+    static_cast<Rotation*>(rot)->set(pitch, yaw, roll);
 }
 
-DIRECTION_API float direction_Direction_getPitch(void* dir) {
-    return static_cast<Direction*>(dir)->getPitch();
+DIRECTION_API float direction_Rotation_getPitch(void* rot) {
+    return static_cast<Rotation*>(rot)->getPitch();
 }
 
-DIRECTION_API float direction_Direction_getYaw(void* dir) {
-    return static_cast<Direction*>(dir)->getYaw();
+DIRECTION_API float direction_Rotation_getYaw(void* rot) {
+    return static_cast<Rotation*>(rot)->getYaw();
 }
 
-DIRECTION_API float direction_Direction_getRoll(void* dir) {
-    return static_cast<Direction*>(dir)->getRoll();
+DIRECTION_API float direction_Rotation_getRoll(void* rot) {
+    return static_cast<Rotation*>(rot)->getRoll();
 }
 
-DIRECTION_API void direction_Direction_reset(void* dir) {
-    static_cast<Direction*>(dir)->reset();
+DIRECTION_API void direction_Rotation_reset(void* rot) {
+    static_cast<Rotation*>(rot)->reset();
 }
 
 // RotationalBody operations
@@ -115,15 +115,15 @@ DIRECTION_API void direction_RotationalBody_reset(void* body) {
 }
 
 DIRECTION_API float direction_RotationalBody_getPitch(void* body) {
-    return static_cast<RotationalBody*>(body)->direction.getPitch();
+    return static_cast<RotationalBody*>(body)->rotation.getPitch();
 }
 
 DIRECTION_API float direction_RotationalBody_getYaw(void* body) {
-    return static_cast<RotationalBody*>(body)->direction.getYaw();
+    return static_cast<RotationalBody*>(body)->rotation.getYaw();
 }
 
 DIRECTION_API float direction_RotationalBody_getRoll(void* body) {
-    return static_cast<RotationalBody*>(body)->direction.getRoll();
+    return static_cast<RotationalBody*>(body)->rotation.getRoll();
 }
 
 // RotationalForce operations

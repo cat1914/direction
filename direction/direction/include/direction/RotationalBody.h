@@ -3,15 +3,15 @@
 
 #include "Export.h"
 #include "Vector3.h"
-#include "Direction.h"
+#include "Rotation.h"
 
 namespace direction {
 
 class DIRECTION_API RotationalBody {
 public:
-    Direction direction;
-    Direction angularVelocity;
-    Direction angularAcceleration;
+    Rotation rotation;
+    Rotation angularVelocity;
+    Rotation angularAcceleration;
 
     float momentOfInertia;
     bool isStatic;

@@ -3,7 +3,7 @@ CMakeFiles/direction_test.dir/src/main.cpp.o: \
  /workspace/direction/direction/include/direction/direction.h \
  /workspace/direction/direction/include/direction/Export.h \
  /workspace/direction/direction/include/direction/Vector3.h \
- /workspace/direction/direction/include/direction/Direction.h \
+ /workspace/direction/direction/include/direction/Rotation.h \
  /workspace/direction/direction/include/direction/RotationalBody.h \
  /workspace/direction/direction/include/direction/RotationalForce.h \
  /workspace/direction/direction/include/direction/RotationalWorld.h \
